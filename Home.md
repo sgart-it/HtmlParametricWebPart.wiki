@@ -37,6 +37,7 @@ Or a Silverlight web part
   `</object>`
   `<iframe id="_sl_historyFrame" style="visibility:hidden;height:0px;width:0px;border:0px"></iframe>`
 `</div>`
+
 where Parameter 1 is the url of XAP file
 
 Or you can show a different message if user are logged with secure protocol on not:
