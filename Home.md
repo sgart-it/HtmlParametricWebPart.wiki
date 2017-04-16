@@ -1,4 +1,3 @@
-# Project Description
 A Web Part to build html with parameters taken from the context of SharePoint 2007
 
 [url:https://www.sgart.it/IT/informatica/html-parametric-web-part-per-sharepoint-2007/post]
