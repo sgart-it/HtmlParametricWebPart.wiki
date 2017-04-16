@@ -1,4 +1,4 @@
-*Project Description*
+# Project Description
 {project:description}
 
 [url:https://www.sgart.it/IT/informatica/html-parametric-web-part-per-sharepoint-2007/post]
@@ -7,18 +7,18 @@
 With this web part you can, for example, build a Flash Web Part. 
 Simply open tool pane and insert this code:
 
-<object id="sgartMovie" classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" 
-  codebase="{s:urlscheme}://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0" 
-  width="{sp:param1}" height="{sp:param2}" > 
-  <param name="movie" value="{sq:movie}" /> 
-  <param name="quality" value="high" /> 
-  <param name="bgcolor" value="#ffffff" /> 
-  <embed name="sgartMovie" width="{sp:param1}" height="{sp:param2}" 
-    src="{sq:movie}" quality="high" bgcolor="#ffffff"
-	type="application/x-shockwave-flash" 
-    pluginspage="{s:urlscheme}://www.macromedia.com/go/getflashplayer"> 
-  </embed> 
-</object> 
+`<object id="sgartMovie" classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" `
+  `codebase="{s:urlscheme}://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0" `
+  `width="{sp:param1}" height="{sp:param2}" > `
+  `<param name="movie" value="{sq:movie}" /> `
+  `<param name="quality" value="high" /> `
+  `<param name="bgcolor" value="#ffffff" /> `
+  `<embed name="sgartMovie" width="{sp:param1}" height="{sp:param2}" `
+    `src="{sq:movie}" quality="high" bgcolor="#ffffff"`
+	`type="application/x-shockwave-flash" `
+    `pluginspage="{s:urlscheme}://www.macromedia.com/go/getflashplayer"> `
+  `</embed> `
+`</object> `
 
 
 the url of movie is taken form query string parameter named "movie" ( see tag {sq:movie} ) end width and height is taken from "Parameter 1" and "Parameter 2" accessible in tool pane ( see tag {sp:param1} and {sp:param2} ).
