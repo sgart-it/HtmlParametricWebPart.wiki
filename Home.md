@@ -24,36 +24,36 @@ the url of movie is taken form query string parameter named "movie" ( see tag {s
 
 Or a Silverlight web part
 
-<div id="silverlightControlHost">
-  <object data="data:application/x-silverlight-2," type="application/x-silverlight-2" width="200" height="200">
-    <param name="source" value="{sp:param1}"/> 
-    <param name="onError" value="onSilverlightError" /> 
-    <param name="background" value="white" /> 
-    <param name="minRuntimeVersion" value="4.0.50826.0" /> 
-    <param name="autoUpgrade" value="true" />
-    <a href="http://go.microsoft.com/fwlink/?LinkID=149156&v=4.0.50826.0" style="text-decoration:none"> 
-      <img src="http://go.microsoft.com/fwlink/?LinkId=161376" alt="Get Microsoft Silverlight" style="border-style:none"/>  
-     </a>
-  </object>
-  <iframe id="_sl_historyFrame" style="visibility:hidden;height:0px;width:0px;border:0px"></iframe>
-</div>
+`<div id="silverlightControlHost">`
+  `<object data="data:application/x-silverlight-2," type="application/x-silverlight-2" width="200" height="200">`
+    `<param name="source" value="{sp:param1}"/> `
+    `<param name="onError" value="onSilverlightError" /> `
+    `<param name="background" value="white" /> `
+    `<param name="minRuntimeVersion" value="4.0.50826.0" /> `
+    `<param name="autoUpgrade" value="true" />`
+    `<a href="http://go.microsoft.com/fwlink/?LinkID=149156&v=4.0.50826.0" style="text-decoration:none"> `
+      `<img src="http://go.microsoft.com/fwlink/?LinkId=161376" alt="Get Microsoft Silverlight" style="border-style:none"/>  `
+     `</a>`
+  `</object>`
+  `<iframe id="_sl_historyFrame" style="visibility:hidden;height:0px;width:0px;border:0px"></iframe>`
+`</div>`
 where Parameter 1 is the url of XAP file
 
 Or you can show a different message if user are logged with secure protocol on not:
 
-<h3 id="secure">?</h3>
-<script language="javascript">
-var objSecure = document.getElementById("secure");
-if ("{s:urlscheme}" == "https") {
-  objSecure.innerText = "Secure protocol https";
-} else{
-  objSecure.innerText = "Normal protocol http";
-}
-</script>
+`<h3 id="secure">?</h3>`
+`<script language="javascript">`
+`var objSecure = document.getElementById("secure");`
+`if ("{s:urlscheme}" == "https") {`
+  `objSecure.innerText = "Secure protocol https";`
+`} else{`
+  `objSecure.innerText = "Normal protocol http";`
+`}`
+`</script>`
 
 Or build a link with the login information:
 
-<a href="http://changepwd.local/{s:userdomain}_{s:userlogin}">Hello <b>{s:username}</b> to change your password click here</a>
+`<a href="http://changepwd.local/{s:userdomain}_{s:userlogin}">Hello <b>{s:username}</b> to change your password click here</a>`
 
 and much more
 
